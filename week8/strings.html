@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Python vs. JavaScript Strings</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+</head>
+<body>
+
+    <div class="container mt-5">
+        <h2>Comparison of Strings in Python and JavaScript</h2>
+        <table class="table table-bordered table-striped">
+            <thead class="thead-light">
+                <tr>
+                    <th>Feature</th>
+                    <th>Python</th>
+                    <th>JavaScript</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>Data Type</strong></td>
+                    <td><code>str</code></td>
+                    <td>Primitive <code>string</code></td>
+                </tr>
+                <tr>
+                    <td><strong>Immutability</strong></td>
+                    <td>Immutable: Once created, cannot be changed.</td>
+                    <td>Immutable: Once created, cannot be changed.</td>
+                </tr>
+                <tr>
+                    <td><strong>String Literals</strong></td>
+                    <td>Single quotes (<code>'...'</code>), double quotes (<code>"..."</code>), triple quotes (<code>'''...'''</code> or <code>"""..."""</code>) for multiline strings.</td>
+                    <td>Single quotes (<code>'...'</code>), double quotes (<code>"..."</code>), backticks (<code>`...`</code>) for template literals.</td>
+                </tr>
+                <tr>
+                    <td><strong>Concatenation</strong></td>
+                    <td><code>+</code> operator, <code>str.join()</code> method.</td>
+                    <td><code>+</code> operator, <code>concat()</code> method.</td>
+                </tr>
+                <tr>
+                    <td><strong>Interpolation</strong></td>
+                    <td>f-strings (e.g., <code>f"Hello, {name}"</code>), <code>%</code> operator (older style), <code>.format()</code> method.</td>
+                    <td>Template literals (e.g., <code>`Hello, ${name}`</code>).</td>
+                </tr>
+                <tr>
+                    <td><strong>Indexing</strong></td>
+                    <td>Zero-based indexing (e.g., <code>s[0]</code>). Supports negative indexing (e.g., <code>s[-1]</code> for the last character).</td>
+                    <td>Zero-based indexing (e.g., <code>s[0]</code>). Does not directly support negative indexing for single character access (though slice can achieve similar results).</td>
+                </tr>
+                <tr>
+                    <td><strong>Slicing</strong></td>
+                    <td><code>s[start:end:step]</code> (e.g., <code>s[1:5]</code>, <code>s[:3]</code>, <code>s[::2]</code>).</td>
+                    <td><code>s.slice(start, end)</code>, <code>s.substring(start, end)</code>, <code>s.substr(start, length)</code> (legacy, generally discouraged).</td>
+                </tr>
+                <tr>
+                    <td><strong>Length</strong></td>
+                    <td><code>len(s)</code> function.</td>
+                    <td><code>s.length</code> property.</td>
+                </tr>
+                <tr>
+                    <td><strong>Common Methods</strong></td>
+                    <td><code>.lower()</code>, <code>.upper()</code>, <code>.strip()</code>, <code>.split()</code>, <code>.find()</code>, <code>.replace()</code>, <code>.startswith()</code>, <code>.endswith()</code>.</td>
+                    <td><code>.toLowerCase()</code>, <code>.toUpperCase()</code>, <code>.trim()</code>, <code>.split()</code>, <code>.indexOf()</code>, <code>.replace()</code>, <code>.startsWith()</code>, <code>.endsWith()</code>.</td>
+                </tr>
+                <tr>
+                    <td><strong>Unicode Support</strong></td>
+                    <td>Excellent built-in support for Unicode (UTF-8 by default).</td>
+                    <td>Excellent built-in support for Unicode (UTF-16 internally, but largely transparent).</td>
+                </tr>
+                <tr>
+                    <td><strong>Truthiness</strong></td>
+                    <td>Empty string (<code>""</code>) is considered <code>False</code> in boolean contexts; non-empty strings are <code>True</code>.</td>
+                    <td>Empty string (<code>""</code>) is considered <code>false</code> in boolean contexts; non-empty strings are <code>true</code>.</td>
+                </tr>
+                <tr>
+                    <td><strong>Comparison</strong></td>
+                    <td>Uses standard comparison operators (<code>==</code>, <code>!=</code>, <code>&lt;</code>, <code>&gt;</code>, <code>&lt;=</code>, <code>&gt;=</code>) based on lexicographical order (Unicode code points).</td>
+                    <td>Uses standard comparison operators (<code>==</code>, <code>!=</code>, <code>&lt;</code>, <code>&gt;</code>, <code>&lt;=</code>, <code>&gt;=</code>) based on lexicographical order (Unicode code units). Note the difference in underlying Unicode representation can sometimes lead to subtle differences in sorting. Also has strict equality (<code>===</code> and <code>!==</code>) which also checks type.</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.5.3/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+</body>
+</html>

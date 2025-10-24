@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>ToDo App</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1>My ToDo List</h1>
+
+    <form action="/add" method="post">
+      <input type="text" name="task" placeholder="New task" required>
+      <button type="submit">Add</button>
+    </form>
+
+    <ul>
+      {% for todo in todos %}
+        <li class="{% if todo.done %}done{% endif %}">
+          {{ todo.id}}
+          {{ todo.task }}
+          {{ todo.completed }}
+
+          <!-- Toggle button -->
+          <form action="{{ url_for('toggle', todo_id=todo.id) }}" method="post" style="display:inline;">
+            <button type="submit">Toggle</button>
+          </form>
+
+          <!-- Delete button -->
+          <form action="{{ url_for('delete', todo_id=todo.id) }}" method="post" style="display:inline;">
+            <button type="submit">Delete</button>
+          </form>
+
+          <!-- 
+          <form action="/toggle/{{todo.id}}" method="post" style="display:inline;">
+            <button type="submit">Toggle</button>
+          </form>
+
+          <form action="/delete/{{todo.id}}" method="post" style="display:inline;">
+            <button type="submit">Delete</button>
+          </form>
+          -->
+
+        </li>
+      {% endfor %}
+    </ul>
+  </div>
+</body>
+</html>

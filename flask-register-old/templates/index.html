@@ -1,0 +1,15 @@
+{% extends "layout.html" %}
+
+{% block body %}
+    <h1>Register</h1>
+    <form action="/register" method="post">
+        <input autocomplete="off" autofocus name="name" placeholder="Name" type="text">
+        <select name="Subject">
+        <option disabled selected value="Subject"></option>
+        <option value="OS-101">Operating Systems 101</option>
+        <option value="Programming-101">Introduction to Programming</option>
+        <option value="DS-101">Data Structures</option>
+        </select>
+        <button type="submit">Register</button>
+    </form>
+{% endblock %}

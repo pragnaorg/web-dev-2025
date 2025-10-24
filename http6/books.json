@@ -1,0 +1,24 @@
+{
+      "books": [
+        {
+          "isbn": "978-0321765723",
+          "title": "The Lord of the Rings",
+          "author": "J.R.R. Tolkien",
+          "published": "1954-07-29",
+          "publisher": "George Allen & Unwin",
+          "pages": 1178,
+          "description": "A classic high fantasy novel.",
+          "website": "https://www.amazon.com/Lord-Rings-J-R-R-Tolkien/dp/0618260266"
+        },
+        {
+          "isbn": "978-0743273565",
+          "title": "The Hitchhiker's Guide to the Galaxy",
+          "author": "Douglas Adams",
+          "published": "1979-10-12",
+          "publisher": "Pan Books",
+          "pages": 224,
+          "description": "A comedic science fiction series.",
+          "website": "https://www.amazon.com/Hitchhikers-Guide-Galaxy-Douglas-Adams/dp/0345391802"
+        }
+      ]
+    }

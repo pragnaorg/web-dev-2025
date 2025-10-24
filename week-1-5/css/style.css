@@ -1,0 +1,19 @@
+.centered
+{
+    text-align: center;
+}
+
+.large
+{
+    font-size: large; color: blue;
+}
+
+.medium
+{
+    font-size: medium;
+}
+
+.small
+{
+    font-size: small;
+}

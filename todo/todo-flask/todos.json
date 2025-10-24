@@ -1,0 +1,27 @@
+[
+    {
+        "id": 1,
+        "task": "Finish the exercise",
+        "completed": true
+    },
+    {
+        "id": 2,
+        "task": "New task 2",
+        "completed": false
+    },
+    {
+        "id": 3,
+        "task": "New task 3",
+        "completed": false
+    },
+    {
+        "id": 4,
+        "task": "New task 5",
+        "completed": false
+    },
+    {
+        "id": 5,
+        "task": "new task 10",
+        "completed": false
+    }
+]

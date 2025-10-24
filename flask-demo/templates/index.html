@@ -1,0 +1,9 @@
+{% extends "layout.html" %}
+
+{% block body %}
+    <form action="/greet" method="POST">
+        <input autocomplete="off" autofocus name="name" placeholder="Enter your name" type="text">
+        <input autocomplete="off" autofocus name="address" placeholder="Enter your ciy" type="text">
+        <button type="submit">Greet</button>
+    </form>
+{% endblock %}
